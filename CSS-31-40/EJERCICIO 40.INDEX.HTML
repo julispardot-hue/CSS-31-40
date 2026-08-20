@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Página con dos columnas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .contenedor {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .columna1 {
+            width: 25%;
+            background-color: #eee;
+            padding: 20px;
+        }
+
+        .columna2 {
+            width: 75%;
+            padding: 20px;
+        }
+
+        .menu {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu li {
+            margin-bottom: 10px;
+        }
+
+        .menu a {
+            display: block;
+            padding: 10px;
+            background-color: #ccc;
+            color: black;
+            text-decoration: none;
+        }
+
+        .menu a:hover {
+            background-color: #999;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- Primera columna: menú -->
+        <div class="columna1">
+            <h2>Menú</h2>
+
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- Segunda columna: contenido -->
+        <div class="columna2">
+            <h1>Página principal</h1>
+
+            <p>
+                Esta es la segunda columna de la página.
+                Aquí se puede colocar el contenido principal.
+            </p>
+
+            <p>
+                Selecciona una opción del menú para navegar por la página.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

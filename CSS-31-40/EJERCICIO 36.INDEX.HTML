@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Párrafos superpuestos</title>
+
+    <style>
+        p {
+            width: 300px;
+            padding: 20px;
+            border: 1px solid black;
+        }
+
+        .segundo {
+            position: relative;
+            top: -50px;
+            left: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p>
+        Este es el primer párrafo. Permanece en su posición original.
+    </p>
+
+    <p class="segundo">
+        Este es el segundo párrafo. Se desplaza hacia arriba y hacia la derecha,
+        quedando casi superpuesto al primero.
+    </p>
+
+</body>
+</html>

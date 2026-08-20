@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Div superpuestos</title>
+
+    <style>
+        .div1 {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            width: 300px;
+            height: 200px;
+            background-color: #66ccff;
+            z-index: 1;
+        }
+
+        .div2 {
+            position: absolute;
+            top: 80px;
+            left: 80px;
+            width: 220px;
+            height: 150px;
+            background-color: #ffcc66;
+            z-index: 2;
+        }
+
+        .div3 {
+            position: absolute;
+            top: 110px;
+            left: 110px;
+            width: 140px;
+            height: 100px;
+            background-color: #ff9999;
+            z-index: 3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="div1">Div grande</div>
+
+    <div class="div2">Div mediano</div>
+
+    <div class="div3">Div pequeño</div>
+
+</body>
+</html>
